@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Lost &amp; Found - Tourist Safety Portal</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@300;400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#007f80",
+                        "accent-orange": "#f97316",
+                        "background-light": "#f5f8f8",
+                        "background-dark": "#0f2323",
+                    },
+                    fontFamily: {
+                        "display": ["Public Sans", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+</head>
+<body class="font-display bg-background-light dark:bg-background-dark text-[#101818] min-h-screen">
+<!-- Top Navigation Bar -->
+<header class="sticky top-0 z-50 bg-white/95 backdrop-blur-sm border-b border-slate-100 px-6 lg:px-20 py-4">
+<div class="max-w-7xl mx-auto flex items-center justify-between">
+<div class="flex items-center gap-3"><div class="p-2 bg-primary rounded-lg text-white">
+<span class="material-symbols-outlined text-2xl">security</span>
+</div>
+<h1 class="text-primary text-xl font-bold tracking-tight whitespace-nowrap">Tourist Safety Portal</h1></div>
+<nav class="hidden md:flex items-center gap-8">
+  <!-- Home -->
+  <a class="text-[#101818] hover:text-primary font-medium transition-colors"
+     href="index.html">
+    Home
+  </a>
+  <!-- Lost & Found (Active) -->
+  <a class="text-[#101818] hover:text-primary font-medium transition-colors border-b-2 border-primary"
+     href="lostandfound.html">
+    Lost & Found
+  </a>
+  <!-- Safety Tips -->
+  <a class="text-[#101818] hover:text-primary font-medium transition-colors"
+     href="safety.html">
+    Safety Tips
+  </a>
+  <!-- Report Incident -->
+  <a class="text-[#101818] hover:text-primary font-medium transition-colors"
+     href="report.html">
+    Report
+  </a>
+  <!-- Track Ticket -->
+  <a class="text-[#101818] hover:text-primary font-medium transition-colors"
+     href="ticket.html">
+    Track
+  </a>
+  <!-- Emergency -->
+  <a class="text-[#101818] hover:text-primary font-medium transition-colors"
+     href="emergency.html">
+    Emergency
+  </a>
+  <!-- Contact -->
+  <a class="text-[#101818] hover:text-primary font-medium transition-colors"
+     href="contact.html">
+    Contact
+  </a>
+</nav>
+</nav>
+<div class="flex items-center gap-4">
+<a href="emergency.html"
+   class="bg-accent-orange text-white px-5 py-2.5 rounded-lg font-bold flex items-center gap-2 hover:bg-orange-600 transition-all shadow-md">
+  <span class="material-symbols-outlined">emergency_share</span>
+  <span class="hidden sm:inline">Emergency Call</span>
+</a>
+<span class="material-symbols-outlined">emergency_share</span>
+<span class="hidden sm:inline">Emergency Call</span>
+</button>
+<div class="size-10 rounded-full bg-primary/10 border border-primary/20 flex items-center justify-center overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="User profile avatar photo" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAIzIEWC75T6CPdKmedUugrsSRSqsrSqJ92soTPc34mF6uRzs_QRmbpPOYCen9VXMBqyJptgOg3L-e2lAak0M5sLT7f1UeY9LngxCvDSJYA8DZnXpFAUwqTag8XS3S_urWQ7tCqHOwceAeFy29_77I1Ec5lsM5wEF2qfEQjHo0GI4NHke49v9Nq35nYY9rHxHKSkLPK1CipWHxJGDXWuWbOqEPS7JRSuORgVA4wHzPMlBJq5F24f2JDbSIcLXUCTD1WKTi_k_AtNDxP"/>
+</div>
+</div>
+</div>
+</header>
+<main class="max-w-7xl mx-auto px-6 lg:px-20 py-12">
+<!-- Hero Section -->
+<div class="mb-12">
+<h2 class="text-4xl md:text-5xl font-black text-[#101818] mb-4">Lost &amp; Found Portal</h2>
+<p class="text-lg text-slate-600 max-w-2xl">If you have lost a personal item or found something belonging to another traveler, please use this secure portal to report it. We'll help coordinate the recovery.</p>
+</div>
+<!-- Toggle Switcher -->
+<div class="flex flex-col sm:flex-row gap-4 mb-8">
+<button class="flex-1 flex items-center justify-center gap-3 bg-accent-orange text-white py-4 px-6 font-bold text-lg transition-transform active:scale-95 rounded-lg shadow-sm hover:shadow-md">
+<span class="material-symbols-outlined">search</span>
+                Report Lost Item
+            </button>
+<button class="flex-1 flex items-center justify-center gap-3 bg-white border-2 border-primary text-primary py-4 px-6 font-bold text-lg hover:bg-primary/5 transition-all rounded-lg shadow-sm hover:shadow-md">
+<span class="material-symbols-outlined">front_hand</span>
+                Report Found Item
+            </button>
+</div>
+<div class="grid lg:grid-cols-3 gap-12">
+<!-- Form Section -->
+<div class="lg:col-span-2">
+<div class="bg-white rounded-2xl shadow-sm border border-slate-100 p-8">
+<h3 class="text-xl font-bold mb-6 flex items-center gap-2">
+<span class="material-symbols-outlined text-primary">edit_note</span>
+                        Item Details Report
+                    </h3>
+<form class="space-y-6">
+<div class="grid md:grid-cols-2 gap-6">
+<div class="flex flex-col gap-2">
+<label class="text-sm font-bold text-slate-700">Item Name</label>
+<input class="w-full rounded-lg border-slate-200 focus:border-primary focus:ring-primary/20 p-3 h-12" placeholder="e.g. Black Nikon Camera D850" type="text"/>
+</div>
+<div class="flex flex-col gap-2">
+<label class="text-sm font-bold text-slate-700">Category</label>
+<select class="w-full rounded-lg border-slate-200 focus:border-primary focus:ring-primary/20 p-3 h-12">
+<option>Electronics</option>
+<option>Personal Documents</option>
+<option>Bags &amp; Luggage</option>
+<option>Wallets &amp; Keys</option>
+<option>Clothing</option>
+<option>Other</option>
+</select>
+</div>
+</div>
+<div class="flex flex-col gap-2 relative">
+<label class="text-sm font-bold text-slate-700">Location Last Seen</label>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-3 top-3 text-slate-400">location_on</span>
+<input class="w-full rounded-lg border-slate-200 focus:border-primary focus:ring-primary/20 pl-10 pr-3 h-12" placeholder="e.g. Central Station Platform 4" type="text"/>
+</div>
+</div>
+<div class="grid md:grid-cols-2 gap-6">
+<div class="flex flex-col gap-2">
+<label class="text-sm font-bold text-slate-700">Date Lost</label>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-3 top-3 text-slate-400">calendar_today</span>
+<input class="w-full rounded-lg border-slate-200 focus:border-primary focus:ring-primary/20 pl-10 pr-3 h-12" type="date"/>
+</div>
+</div>
+<div class="flex flex-col gap-2">
+<label class="text-sm font-bold text-slate-700">Contact Information</label>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-3 top-3 text-slate-400">contact_mail</span>
+<input class="w-full rounded-lg border-slate-200 focus:border-primary focus:ring-primary/20 pl-10 pr-3 h-12" placeholder="Email or Phone Number" type="text"/>
+</div>
+</div>
+</div>
+<div class="flex flex-col gap-2">
+<label class="text-sm font-bold text-slate-700">Additional Description</label>
+<textarea class="w-full rounded-lg border-slate-200 focus:border-primary focus:ring-primary/20 p-3" placeholder="Any unique identifiers (scratches, stickers, specific contents)..." rows="4"></textarea>
+</div>
+<button class="w-full bg-accent-orange text-white py-4 rounded-xl font-black text-lg hover:bg-orange-600 transition-all shadow-lg shadow-orange-200" type="submit">
+                            Submit Report
+                        </button>
+</form>
+</div>
+</div>
+<!-- Recently Reported Section Sidebar -->
+<div class="lg:col-span-1">
+<div class="flex items-center justify-between mb-6">
+<h3 class="text-xl font-bold">Recent Reports</h3>
+<a class="text-primary text-sm font-bold hover:underline" href="#">View All</a>
+</div>
+<div class="space-y-6">
+<!-- Item Card 1 -->
+<div class="bg-white rounded-xl shadow-sm border border-slate-100 overflow-hidden group">
+<div class="relative h-40">
+<img class="w-full h-full object-cover" data-alt="A professional black camera on a table" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCTD23u9Lh5LcP8VD89iczxVUSpHYspZ2bsIgzoRrFZ_5QEaMfpovRc5kxal-675V0jkkYZ03KnPR_kLPTS3N-DPMSvENY6U7-G_CkQZLX2wGIhtOlmt6WoB1WC5gfMdM880fjLlrXMVj5wOOWu2zZ0FkkY3H78sSB6BjS19nHB-P_26P1dC6kU6kqQnEZtkp8FAe0iHeAi1yJCRBrw2lsDzEp6JSZfu_dfKhNPdITU5Hwq5FFH4WtlqVHmZlU_C5Zy2dMq5nOozS4h"/>
+<span class="absolute top-3 left-3 bg-accent-orange text-white text-[10px] font-black uppercase tracking-widest px-2 py-1 rounded">Lost</span>
+</div>
+<div class="p-4">
+<h4 class="font-bold text-lg mb-1 group-hover:text-primary transition-colors">Nikon Digital Camera</h4>
+<div class="flex items-center gap-2 text-slate-500 text-sm mb-3">
+<span class="material-symbols-outlined text-sm">location_on</span>
+<span>City Center Park</span>
+</div>
+<div class="flex justify-between items-center pt-3 border-t border-slate-50">
+<span class="text-xs text-slate-400 font-medium italic">2 hours ago</span>
+<button class="text-primary text-xs font-bold hover:bg-primary/5 px-2 py-1 rounded">Details</button>
+</div>
+</div>
+</div>
+<!-- Item Card 2 -->
+<div class="bg-white rounded-xl shadow-sm border border-slate-100 overflow-hidden group">
+<div class="relative h-40">
+<img class="w-full h-full object-cover" data-alt="A leather wallet laying on a wooden floor" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCkUhnDf8NfcQJq1AStCA89tApalJCcPBHUgAOtdSrNIis5mwZyjvZAGTlogy0jVMYNqO_n5LC4fMehXuGHtzGdN75txrGsutbTC-sQ-YIDdmPFoTk7Kru55jwawktrNQPJW_o9xAyzbuhMZctpl1jIc4mP1XI1BMmfPvJq4u6SnFA6bq_eqQv4l1u7LGCNFaOAyRCuKq6Pp1XWeSjkU4iHYU_jTwNa1gihmjwY_gewcZuIzpVhWe1Cj9Fdf4lbQGsA5RoMj498Jl5j"/>
+<span class="absolute top-3 left-3 bg-primary text-white text-[10px] font-black uppercase tracking-widest px-2 py-1 rounded">Found</span>
+</div>
+<div class="p-4">
+<h4 class="font-bold text-lg mb-1 group-hover:text-primary transition-colors">Leather Brown Wallet</h4>
+<div class="flex items-center gap-2 text-slate-500 text-sm mb-3">
+<span class="material-symbols-outlined text-sm">location_on</span>
+<span>Museum District</span>
+</div>
+<div class="flex justify-between items-center pt-3 border-t border-slate-50">
+<span class="text-xs text-slate-400 font-medium italic">5 hours ago</span>
+<button class="text-primary text-xs font-bold hover:bg-primary/5 px-2 py-1 rounded">Details</button>
+</div>
+</div>
+</div>
+<!-- Item Card 3 -->
+<div class="bg-white rounded-xl shadow-sm border border-slate-100 overflow-hidden group">
+<div class="relative h-40">
+<img class="w-full h-full object-cover" data-alt="A white smartphone on a desk" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBdaiJCg_RSKaXlkbwGsxLVkoE67He8GsHWFtar018s4HVajVPpahAEnxXW8urajqnmFsG4tZIn6G-pdRGTkRSFdbK7ONoLeCb_D32Yt8qXpn99CdyDWgdj20qYogNPxCgriHrR5iB9YIH0cb9oUEbTTXl9_HrTxl1vhixYsXIMpsMZS-mZ5LnVKK9vmIFHRftII8JSAR52Ik6gQmeF_k1yqeMboyB3uwSegXanz3gfwwrJ8XPW3CK2KTRnitspmbn6pIxNh7B-yqtb"/>
+<span class="absolute top-3 left-3 bg-accent-orange text-white text-[10px] font-black uppercase tracking-widest px-2 py-1 rounded">Lost</span>
+</div>
+<div class="p-4">
+<h4 class="font-bold text-lg mb-1 group-hover:text-primary transition-colors">iPhone 14 Pro</h4>
+<div class="flex items-center gap-2 text-slate-500 text-sm mb-3">
+<span class="material-symbols-outlined text-sm">location_on</span>
+<span>Grand Central Terminal</span>
+</div>
+<div class="flex justify-between items-center pt-3 border-t border-slate-50">
+<span class="text-xs text-slate-400 font-medium italic">1 day ago</span>
+<button class="text-primary text-xs font-bold hover:bg-primary/5 px-2 py-1 rounded">Details</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- Map/Location Section -->
+<section class="max-w-7xl mx-auto px-6 lg:px-20 py-12">
+<div class="bg-white p-4 rounded-2xl shadow-sm border border-slate-100">
+<div class="flex items-center gap-3 mb-4 p-4">
+<span class="material-symbols-outlined text-primary text-3xl">map</span>
+<div>
+<h3 class="text-lg font-bold">Lost &amp; Found Heatmap</h3>
+<p class="text-sm text-slate-500">Common areas where items are reported frequently.</p>
+</div>
+</div>
+<div class="w-full h-[400px] rounded-xl bg-slate-100 flex items-center justify-center relative overflow-hidden">
+<div class="absolute inset-0 bg-cover bg-center opacity-70" data-alt="Map showing common areas for lost and found items" data-location="New York" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuD6csO1V28ZmBbIgiyWgfd14lg9DQBcVJnR2Zp0Tik-jtxBuj0cVcnik65HmKc3rfQxwGv6oifAAgtutBPzpvRp_6Zpnd2dulsLu_wJUvEDheJbf-q873zt4JuXUU4CPtKVEnpJTo0ijGqjWeOoaF9U4u-UHbhOQxIoGeu9HFLxx8RCMEXTHx6kG9ZdXfO7yQTOK1fCKeYTgK8qPH-BWRxawqt_-GGD_hYd2XaEqUzKC9aB66IND_x48Mpha3SK8sH_TYFeHJWdSyDh')"></div>
+<div class="relative z-10 text-slate-500 flex flex-col items-center">
+<span class="material-symbols-outlined text-4xl mb-2">near_me</span>
+<p class="font-bold">Interactive Map Loading...</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="bg-white border-t border-slate-100 pt-16 pb-8 px-6 lg:px-20">
+<div class="max-w-7xl mx-auto">
+<div class="grid md:grid-cols-4 gap-12 mb-16">
+<div class="col-span-1 md:col-span-1">
+<div class="flex items-center gap-3 mb-6">
+<div class="p-2 bg-primary rounded-lg text-white">
+<span class="material-symbols-outlined text-xl">security</span>
+</div>
+<h1 class="text-primary text-lg font-bold">Tourist Safety</h1>
+</div>
+<p class="text-slate-500 text-sm leading-relaxed mb-6">
+                        Dedicated to providing international visitors with a safe and secure travel experience. Your safety is our primary mission.
+                    </p>
+<div class="flex gap-4">
+<a class="text-slate-400 hover:text-primary transition-colors" href="#"><span class="material-symbols-outlined">social_leaderboard</span></a>
+<a class="text-slate-400 hover:text-primary transition-colors" href="#"><span class="material-symbols-outlined">share</span></a>
+<a class="text-slate-400 hover:text-primary transition-colors" href="#"><span class="material-symbols-outlined">info</span></a>
+</div>
+</div>
+<div class="md:col-span-1">
+<h4 class="font-bold text-[#101818] mb-6">Quick Links</h4>
+<ul class="space-y-4 text-sm text-slate-500">
+<li><a class="hover:text-primary" href="safety.html">Safety Guidelines</a></li>
+<li><a class="hover:text-primary" href="emergency.html">Local Emergency Contacts</a></li>
+<li><a class="hover:text-primary" href="report.html">Report an Incident</a></li>
+<li><a class="hover:text-primary" href="ticket.html">Track Ticket Status</a></li>
+</ul>
+</div>
+<div class="md:col-span-1">
+<h4 class="font-bold text-[#101818] mb-6">Portal Support</h4>
+<ul class="space-y-4 text-sm text-slate-500">
+<li><a class="hover:text-primary" href="#">How it Works</a></li>
+<li><a class="hover:text-primary" href="#">Privacy Policy</a></li>
+<li><a class="hover:text-primary" href="#">Terms of Service</a></li>
+<li><a class="hover:text-primary" href="#">Submit Feedback</a></li>
+</ul>
+</div>
+<div class="md:col-span-1">
+<div class="bg-primary/5 p-6 rounded-2xl border border-primary/10">
+<h4 class="font-bold text-primary mb-2 flex items-center gap-2">
+<span class="material-symbols-outlined">call</span>
+                            Emergency 24/7
+                        </h4>
+<p class="text-2xl font-black text-primary mb-4 tracking-tighter">9-1-1</p>
+<p class="text-xs text-slate-500 leading-tight">For immediate life-threatening emergencies, call the local authorities directly.</p>
+<button class="w-full mt-4 bg-primary text-white py-2 rounded-lg text-sm font-bold">Dial Local Emergency</button>
+</div>
+</div>
+</div>
+<div class="border-t border-slate-100 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
+<p class="text-xs text-slate-400">© 2024 Tourist Safety Portal. All rights reserved.</p>
+<div class="flex items-center gap-2 text-xs text-slate-400">
+<span class="material-symbols-outlined text-sm">language</span>
+<span>English (US)</span>
+<span class="mx-2">|</span>
+<span>System Status: Healthy</span>
+<span class="size-2 bg-green-500 rounded-full"></span>
+</div>
+</div>
+</div>
+</footer>
+</body></html>

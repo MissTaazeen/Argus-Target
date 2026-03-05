@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Contact Us | Tourist Safety Portal</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@300;400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#007f80",
+                        "accent-orange": "#f97316",
+                        "background-light": "#f5f8f8",
+                        "background-dark": "#0f2323",
+                    },
+                    fontFamily: {
+                        "display": ["Public Sans", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: "Public Sans", sans-serif;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-[#101818] antialiased">
+<div class="layout-container flex h-full grow flex-col">
+<!-- Top Navigation Bar -->
+<header class="sticky top-0 z-50 bg-white/95 backdrop-blur-sm border-b border-solid border-[#e0eeee] px-6 lg:px-20 py-4">
+<div class="max-w-[1280px] mx-auto flex items-center justify-between">
+<div class="flex items-center gap-3 text-primary">
+<div class="size-8">
+<svg fill="none" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path d="M24 4C25.7818 14.2173 33.7827 22.2182 44 24C33.7827 25.7818 25.7818 33.7827 24 44C22.2182 33.7827 14.2173 25.7818 4 24C14.2173 22.2182 22.2182 14.2173 24 4Z" fill="currentColor"></path>
+</svg>
+</div>
+<h2 class="text-[#101818] text-xl font-extrabold leading-tight tracking-tight">Tourist Safety Portal</h2>
+</div>
+<nav class="hidden md:flex items-center gap-8">
+
+  <!-- Home -->
+  <a class="text-[#101818] hover:text-primary text-sm font-semibold transition-colors"
+     href="index.html">
+    Home
+  </a>
+
+  <!-- Safety Guides -->
+  <a class="text-[#101818] hover:text-primary text-sm font-semibold transition-colors"
+     href="safety.html">
+    Safety Guides
+  </a>
+
+  <!-- Report -->
+  <a class="text-[#101818] hover:text-primary text-sm font-semibold transition-colors"
+     href="report.html">
+    Report
+  </a>
+
+  <!-- Lost & Found -->
+  <a class="text-[#101818] hover:text-primary text-sm font-semibold transition-colors"
+     href="lostandfound.html">
+    Lost & Found
+  </a>
+
+  <!-- Track Ticket -->
+  <a class="text-[#101818] hover:text-primary text-sm font-semibold transition-colors"
+     href="ticket.html">
+    Track
+  </a>
+
+  <!-- Emergency -->
+  <a class="text-[#101818] hover:text-primary text-sm font-semibold transition-colors"
+     href="emergency.html">
+    Emergency
+  </a>
+
+  <!-- Contact (Active Page) -->
+  <a class="text-primary border-b-2 border-primary text-sm font-bold pb-1"
+     href="contact.html">
+    Contact
+  </a>
+
+</nav>
+
+<div class="flex items-center gap-4">
+<button class="flex items-center justify-center rounded-lg h-10 w-10 bg-primary/10 text-primary hover:bg-primary hover:text-white transition-all">
+<span class="material-symbols-outlined">person</span>
+</button>
+</div>
+</div>
+</header>
+<main class="flex-1">
+<!-- Hero Section -->
+<section class="relative bg-gradient-to-b from-primary/5 to-white py-16 px-6 lg:px-20">
+<div class="max-w-[1280px] mx-auto grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+<div class="flex flex-col gap-6">
+<div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-accent-orange/10 text-accent-orange text-xs font-bold uppercase tracking-wider w-fit">
+<span class="relative flex h-2 w-2">
+<span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-accent-orange opacity-75"></span>
+<span class="relative inline-flex rounded-full h-2 w-2 bg-accent-orange"></span>
+</span>
+                            Support Available 24/7
+                        </div>
+<h1 class="text-[#101818] text-4xl lg:text-6xl font-black leading-tight tracking-tighter">
+                            Get in Touch
+                        </h1>
+<p class="text-lg text-[#4a5f5f] max-w-lg leading-relaxed">
+                            Your safety is our priority. Whether you have questions about local regulations or need immediate support, our dedicated team is here to assist you.
+                        </p>
+<div class="flex gap-4">
+<button class="bg-primary text-white px-8 py-3 rounded-lg font-bold hover:shadow-lg hover:shadow-primary/20 transition-all flex items-center gap-2">
+<span class="material-symbols-outlined text-sm">help_center</span>
+                                View FAQs
+                            </button>
+</div>
+</div>
+<div class="relative hidden lg:block h-[400px] rounded-2xl overflow-hidden shadow-2xl">
+<div class="absolute inset-0 bg-primary/10 mix-blend-multiply"></div>
+<img alt="Modern office with helpful staff" class="w-full h-full object-cover" data-alt="Modern government support office interior" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCls8ekbcmB3makIKMI4z-oGZUsp_fLE67FvVcTa2WmSGOyuYlyt8mpd0KVP631vBuk-Jq3dyzG2IK6qw6DEx0hj3uBF8bBIh2mV7I6gz_NWyHO6twK4C7sbhYq_TWyHSlkTJ9Y5-9XKpE2kLjhCJG2zrjPoA27U5rK5OiTq-gqxClQjDBoNh-kgeIehFwKLWgc3kb4gfJLYkN0zOF99dzPQEkqxLDwzjI1aRzZHJHXZ7NuEhrMzI8BbPhVDOHK3P3SEY88q5sRkgFW"/>
+</div>
+</div>
+</section>
+<!-- Contact Grid -->
+<section class="max-w-[1280px] mx-auto px-6 lg:px-20 py-20 -mt-10">
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+<!-- Contact Form Card -->
+<div class="lg:col-span-2 bg-white rounded-xl shadow-xl shadow-primary/5 border border-[#e0eeee] p-8 lg:p-12">
+
+  <!-- Heading -->
+  <div class="mb-8">
+    <h2 class="text-2xl font-bold text-[#101818]">Send us a Message</h2>
+    <p class="text-[#5e8d8d] mt-2">
+      Fill out the form below and we'll get back to you within 24 hours.
+    </p>
+  </div>
+
+  <!-- Contact Form -->
+  <form id="contactForm" class="space-y-6">
+
+    <!-- Name + Email -->
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+
+      <!-- Full Name -->
+      <div class="flex flex-col gap-2">
+        <label class="text-sm font-bold text-[#101818]">
+          Full Name <span class="text-red-500">*</span>
+        </label>
+
+        <input
+          name="fullName"
+          required
+          type="text"
+          placeholder="John Doe"
+          class="w-full border border-[#dae7e7] rounded-lg h-12 px-4
+                 focus:ring-2 focus:ring-primary focus:border-transparent
+                 outline-none transition-all"
+        />
+      </div>
+
+      <!-- Email -->
+      <div class="flex flex-col gap-2">
+        <label class="text-sm font-bold text-[#101818]">
+          Email Address <span class="text-red-500">*</span>
+        </label>
+
+        <input
+          name="email"
+          required
+          type="email"
+          placeholder="john@example.com"
+          class="w-full border border-[#dae7e7] rounded-lg h-12 px-4
+                 focus:ring-2 focus:ring-primary focus:border-transparent
+                 outline-none transition-all"
+        />
+      </div>
+
+    </div>
+
+    <!-- Subject -->
+    <div class="flex flex-col gap-2">
+      <label class="text-sm font-bold text-[#101818]">
+        Subject <span class="text-red-500">*</span>
+      </label>
+
+      <select
+        name="subject"
+        required
+        class="w-full border border-[#dae7e7] rounded-lg h-12 px-4
+               focus:ring-2 focus:ring-primary focus:border-transparent
+               outline-none transition-all appearance-none bg-white"
+      >
+        <option value="">Select Subject</option>
+        <option value="general">General Inquiry</option>
+        <option value="incident">Safety Incident Report</option>
+        <option value="permit">Travel Permit Questions</option>
+        <option value="media">Media & Press</option>
+      </select>
+    </div>
+
+    <!-- Message -->
+    <div class="flex flex-col gap-2">
+      <label class="text-sm font-bold text-[#101818]">
+        Message <span class="text-red-500">*</span>
+      </label>
+
+      <textarea
+        name="message"
+        required
+        rows="5"
+        placeholder="How can we help you?"
+        class="w-full border border-[#dae7e7] rounded-lg p-4
+               focus:ring-2 focus:ring-primary focus:border-transparent
+               outline-none transition-all resize-none"
+      ></textarea>
+    </div>
+
+    <!-- Submit Button -->
+    <button
+      type="submit"
+      class="w-full bg-primary text-white h-14 rounded-lg
+             font-black text-lg hover:bg-primary/90 transition-all"
+    >
+      Submit Message
+    </button>
+
+  </form>
+
+</div>
+<!-- Contact Details Sidebar -->
+<div class="flex flex-col gap-6">
+<!-- Phones -->
+<div class="bg-white p-6 rounded-xl border border-[#e0eeee] shadow-sm">
+<div class="flex items-center gap-4 mb-4">
+<div class="p-2 bg-primary/10 rounded-lg text-primary">
+<span class="material-symbols-outlined">call</span>
+</div>
+<h3 class="font-bold text-lg">Phone Numbers</h3>
+</div>
+<div class="space-y-4">
+<div>
+<p class="text-xs font-bold text-primary uppercase">General Inquiries</p>
+<p class="font-semibold text-[#101818]">+1 (800) 555-0199</p>
+</div>
+<div>
+<p class="text-xs font-bold text-accent-orange uppercase">Emergency Hotline (24/7)</p>
+<p class="font-bold text-[#101818] text-xl">9-1-1-HELP</p>
+</div>
+</div>
+</div>
+<!-- Department Emails -->
+<div class="bg-white p-6 rounded-xl border border-[#e0eeee] shadow-sm">
+<div class="flex items-center gap-4 mb-4">
+<div class="p-2 bg-primary/10 rounded-lg text-primary">
+<span class="material-symbols-outlined">alternate_email</span>
+</div>
+<h3 class="font-bold text-lg">Email Departments</h3>
+</div>
+<div class="space-y-4">
+<div>
+<p class="text-xs font-bold text-[#5e8d8d] uppercase">Support</p>
+<a class="font-semibold text-primary hover:underline" href="mailto:support@touristsafety.gov">support@touristsafety.gov</a>
+</div>
+<div>
+<p class="text-xs font-bold text-[#5e8d8d] uppercase">Press &amp; Media</p>
+<a class="font-semibold text-primary hover:underline" href="mailto:press@touristsafety.gov">press@touristsafety.gov</a>
+</div>
+</div>
+</div>
+<!-- Business Hours -->
+<div class="bg-white p-6 rounded-xl border border-[#e0eeee] shadow-sm">
+<div class="flex items-center gap-4 mb-4">
+<div class="p-2 bg-primary/10 rounded-lg text-primary">
+<span class="material-symbols-outlined">schedule</span>
+</div>
+<h3 class="font-bold text-lg">Operational Hours</h3>
+</div>
+<ul class="space-y-2 text-sm">
+<li class="flex justify-between">
+<span class="text-[#5e8d8d]">Mon - Fri</span>
+<span class="font-bold">08:00 - 18:00</span>
+</li>
+<li class="flex justify-between">
+<span class="text-[#5e8d8d]">Saturday</span>
+<span class="font-bold">09:00 - 13:00</span>
+</li>
+<li class="flex justify-between">
+<span class="text-[#5e8d8d]">Sunday</span>
+<span class="font-bold text-accent-orange">Emergency Only</span>
+</li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+<!-- Map Section -->
+<section class="bg-[#f0f5f5] py-20 px-6 lg:px-20">
+<div class="max-w-[1280px] mx-auto grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+<div class="flex flex-col gap-6">
+<h2 class="text-3xl font-bold text-[#101818]">Visit our Office</h2>
+<p class="text-[#4a5f5f] leading-relaxed">
+                            Our main headquarters is located in the heart of the Administrative District. Feel free to stop by for in-person consultations during office hours.
+                        </p>
+<div class="flex gap-4 items-start">
+<span class="material-symbols-outlined text-primary mt-1">location_on</span>
+<div>
+<p class="font-bold text-lg">1200 Government Plaza</p>
+<p class="text-[#5e8d8d]">Washington, DC 20004</p>
+<p class="text-[#5e8d8d]">United States</p>
+</div>
+</div>
+<a class="text-primary font-bold flex items-center gap-1 hover:gap-2 transition-all" href="#">
+                            View on Google Maps <span class="material-symbols-outlined">arrow_forward</span>
+</a>
+</div>
+<div class="h-[400px] w-full rounded-2xl overflow-hidden shadow-lg bg-[#dae7e7]">
+<!-- Placeholder for Map -->
+<div class="w-full h-full bg-[url('https://placeholder.pics/svg/800x400')] bg-cover bg-center" data-alt="Map showing office location in Washington DC" data-location="Washington DC" style="">
+<div class="w-full h-full bg-primary/5 flex items-center justify-center">
+<div class="bg-white p-4 rounded-full shadow-xl">
+<span class="material-symbols-outlined text-4xl text-primary animate-bounce">location_on</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-white border-t border-[#e0eeee] py-12 px-6 lg:px-20">
+<div class="max-w-[1280px] mx-auto">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
+<div class="col-span-1 md:col-span-2 flex flex-col gap-4">
+<div class="flex items-center gap-3 text-primary">
+<div class="size-6">
+<svg fill="none" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path d="M24 4C25.7818 14.2173 33.7827 22.2182 44 24C33.7827 25.7818 25.7818 33.7827 24 44C22.2182 33.7827 14.2173 25.7818 4 24C14.2173 22.2182 22.2182 14.2173 24 4Z" fill="currentColor"></path>
+</svg>
+</div>
+<h2 class="text-[#101818] text-lg font-bold">Tourist Safety Portal</h2>
+</div>
+<p class="text-sm text-[#5e8d8d] max-w-sm">
+                            An official government website dedicated to ensuring the safety and security of all visitors. Protecting your journey, everywhere you go.
+                        </p>
+</div>
+<div>
+<h4 class="font-bold mb-4">Quick Links</h4>
+<ul class="text-sm space-y-2 text-[#5e8d8d]">
+<li><a href="safety.html">Safety Guides</a></li>
+<li><a href="report.html">Report a Crime</a></li>
+<li><a href="lostandfound.html">Find a Station</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-bold mb-4">Legal</h4>
+<ul class="text-sm space-y-2 text-[#5e8d8d]">
+<li><a class="hover:text-primary transition-colors" href="#">Privacy Policy</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Terms of Service</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Accessibility</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">FOIA Requests</a></li>
+</ul>
+</div>
+</div>
+<div class="border-t border-[#f0f5f5] pt-8 flex flex-col md:flex-row justify-between items-center gap-4 text-xs font-medium text-[#5e8d8d]">
+<p>© 2024 Official Government Tourist Safety Portal. All rights reserved.</p>
+<div class="flex gap-6">
+<a class="hover:text-primary transition-colors" href="#">English</a>
+<a class="hover:text-primary transition-colors" href="#">Español</a>
+<a class="hover:text-primary transition-colors" href="#">Français</a>
+<a class="hover:text-primary transition-colors" href="#">中文</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+</body></html>

@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Tourist Safety Portal - Your Safety is Our Priority</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@300;400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#007f80",
+              "accent-orange": "#f97316",
+              "background-light": "#f5f8f8",
+              "background-dark": "#0f2323",
+            },
+            fontFamily: {
+              "display": ["Public Sans", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        body { font-family: 'Public Sans', sans-serif; }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-[#101818] transition-colors duration-300">
+<!-- Official Banner -->
+<div class="bg-primary/10 dark:bg-primary/20 py-2 px-4 text-center border-b border-primary/20">
+
+
+<!-- 
+<p class="text-xs font-medium text-primary flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-sm">account_balance</span>
+            Official Government Website of the Tourist Safety Department
+        </p>
+-->
+
+
+</div>
+<div class="layout-container flex h-full grow flex-col">
+<!-- Header -->
+<header class="sticky top-0 z-50 bg-white/80 dark:bg-background-dark/80 backdrop-blur-md border-b border-primary/10 px-6 lg:px-20 py-5">
+<div class="max-w-7xl mx-auto flex items-center justify-between">
+<div class="flex items-center gap-3">
+<div class="size-8 bg-primary rounded-lg flex items-center justify-center text-white">
+<span class="material-symbols-outlined">shield_person</span>
+</div>
+<h2 class="text-[#101818] dark:text-white text-xl font-extrabold tracking-tight">Tourist Safety Portal</h2>
+</div>
+<nav class="hidden md:flex items-center gap-8">
+
+  <!-- Home (Active) -->
+  <a class="text-primary text-sm font-bold px-3 py-2 bg-primary/10 rounded-lg"
+     href="index.html">
+    Home
+  </a>
+
+  <!-- Safety Guides -->
+  <a class="text-gray-600 dark:text-gray-300 text-sm font-semibold px-3 py-2 
+            hover:bg-primary/5 hover:text-primary rounded-lg transition-all"
+     href="safety.html">
+    Safety Guides
+  </a>
+
+  <!-- Report -->
+  <a class="text-gray-600 dark:text-gray-300 text-sm font-semibold px-3 py-2 
+            hover:bg-primary/5 hover:text-primary rounded-lg transition-all"
+     href="report.html">
+    Report
+  </a>
+
+  <!-- Lost & Found -->
+  <a class="text-gray-600 dark:text-gray-300 text-sm font-semibold px-3 py-2 
+            hover:bg-primary/5 hover:text-primary rounded-lg transition-all"
+     href="lostandfound.html">
+    Lost & Found
+  </a>
+
+  <!-- Track Ticket -->
+  <a class="text-gray-600 dark:text-gray-300 text-sm font-semibold px-3 py-2 
+            hover:bg-primary/5 hover:text-primary rounded-lg transition-all"
+     href="ticket.html">
+    Track
+  </a>
+
+  <!-- Emergency -->
+  <a class="text-gray-600 dark:text-gray-300 text-sm font-semibold px-3 py-2 
+            hover:bg-primary/5 hover:text-primary rounded-lg transition-all"
+     href="emergency.html">
+    Emergency
+  </a>
+
+  <!-- Contact -->
+  <a class="text-gray-600 dark:text-gray-300 text-sm font-semibold px-3 py-2 
+            hover:bg-primary/5 hover:text-primary rounded-lg transition-all"
+     href="contact.html">
+    Contact
+  </a>
+
+</nav>
+<div class="flex items-center gap-4">
+
+  <!-- Report Incident Button -->
+  <a href="report.html"
+     class="hidden sm:flex bg-accent-orange hover:bg-orange-600 text-white px-6 py-2.5 rounded-xl text-sm font-bold shadow-lg shadow-orange-500/20 transition-all items-center gap-2 active:scale-95">
+    <span class="material-symbols-outlined text-[18px]">report</span>
+    Report Incident
+  </a>
+
+  <!-- Profile Icon -->
+  <div class="bg-primary/5 rounded-full p-1 border border-primary/10 hover:border-primary/30 transition-colors cursor-pointer">
+    <img class="size-8 rounded-full object-cover"
+         src="https://lh3.googleusercontent.com/aida-public/AB6AXuBBrxKUwvSp1Jc_rfEEOUOJPDvBASSEQqQvSKUXTwo_BFn5RqK2qsxxD7vECLBUGU_kWpn0DiX6Z8UoG-m7n75OGJSOjjrdCgDjDUPEVT9l0mtwZondsP3CuFsGcdKC-uST8dPa9-GCWUSDNcgDcSuf4pqh0YKbbO173cLXsLAzO_ZJz1poHChxwCCQ-TaIhEZSx0cs3NrXEpFf2WqKvqJNCHica8EvwQytN07WrQ-H86G2dZT-lJR7Yw4O-vXUqp8jGGgaomedluI2"/>
+  </div>
+
+</div>
+
+<img class="size-8 rounded-full object-cover" data-alt="User profile avatar" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBBrxKUwvSp1Jc_rfEEOUOJPDvBASSEQqQvSKUXTwo_BFn5RqK2qsxxD7vECLBUGU_kWpn0DiX6Z8UoG-m7n75OGJSOjjrdCgDjDUPEVT9l0mtwZondsP3CuFsGcdKC-uST8dPa9-GCWUSDNcgDcSuf4pqh0YKbbO173cLXsLAzO_ZJz1poHChxwCCQ-TaIhEZSx0cs3NrXEpFf2WqKvqJNCHica8EvwQytN07WrQ-H86G2dZT-lJR7Yw4O-vXUqp8jGGgaomedluI2"/>
+</div>
+</div>
+</div>
+</header>
+<main class="flex-1">
+<!-- Hero Section -->
+<section class="relative overflow-hidden pt-16 pb-20 px-6 lg:px-20">
+<div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+<div class="z-10">
+<span class="inline-block px-4 py-1.5 mb-6 bg-primary/10 text-primary text-sm font-bold rounded-full">Available 24/7 in 15+ Languages</span>
+<h1 class="text-4xl md:text-6xl font-black text-[#101818] dark:text-white leading-[1.1] mb-6">
+                            Your Safety is <br/><span class="text-primary">Our Priority</span>
+</h1>
+<p class="text-lg text-gray-600 dark:text-gray-400 mb-10 max-w-xl leading-relaxed">
+                            Explore our city with peace of mind. Access 24/7 emergency support, report incidents instantly, and stay informed about local safety guidelines curated for travelers.
+                        </p>
+<div class="flex flex-wrap gap-4">
+
+  <!-- Report Incident -->
+  <a href="report.html"
+     class="flex-1 sm:flex-none min-w-[180px] h-14 bg-accent-orange hover:bg-orange-600 text-white rounded-xl font-bold text-lg shadow-xl shadow-orange-500/25 flex items-center justify-center gap-2 transition-transform active:scale-95">
+    <span class="material-symbols-outlined">emergency</span>
+    Report Incident
+  </a>
+
+  <!-- Lost & Found -->
+  <a href="lostandfound.html"
+     class="flex-1 sm:flex-none min-w-[180px] h-14 bg-primary hover:bg-[#006a6b] text-white rounded-xl font-bold text-lg shadow-xl shadow-primary/25 flex items-center justify-center gap-2 transition-transform active:scale-95">
+    <span class="material-symbols-outlined">inventory_2</span>
+    Lost & Found
+  </a>
+
+</div>
+<div class="mt-8 flex items-center gap-4 text-sm font-medium text-gray-500 dark:text-gray-400">
+<div class="flex -space-x-2">
+<img class="size-6 rounded-full border-2 border-white" data-alt="Tourist user profile picture" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAULMNtdCMwsW7EiwkdYA8rZMoxV4jxpQRLq26iWRkmF3MOlSPKfu3qmBLLCEcizYn-B47roX_cFc0BGRP1_G3Z1BKFu7s_8yFcEFf9nhga4abq6_UmIVL4KCkHcDodhOhvXbiWvTowm2RM_VXTQFP9TAkyc_D_ToU29oiPGcAGSfZgk-D8qDQsFCMM49s3IaWEkdJ_mUsKCKGpDCLBzfKij5GowIGjMFesf9p0PVvT0f9Ium_dC8IgnqE8PtJcAJTBcIsByp0hTb4j"/>
+<img class="size-6 rounded-full border-2 border-white" data-alt="Local resident profile picture" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCgzk30qLSIhHM-XhIv6MELyDM-GuhKvRfm6S7odUjLm3oSYRd7VRvMWIBRPyl29zAKzOC9e3A8IrYxZxMMeE1DNikb_vIiX6vumhNS2Nnv3OTzeiYiofuDJBLBVf7I2znBNmxFzjw3sMXTTPRqpw_qEHiam6inRl4W1O8BOCZ73oTu43m4KO9uPdJuLLqoEZtNCy3nnWoNqzPfipiUkhl6PObc5k047Y8JDDj_EQHovpSxxdDapIIkpQbk7WaW3N5GW07wXkto_fdo"/>
+<img class="size-6 rounded-full border-2 border-white" data-alt="Public safety officer profile" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDnvWj1MLuXiqIhzFqXrxXEIFB5gWTYMK3mvJiTFpxFE1tVnTFLwn4vLaEgSv2IJUK3Maf0yHSw592Y8-OJU1Zxkv7ps1WJEJnvtV6SHhUfE7EzYUMuv2X8oz85IG-aqmf4ks_x5FkHwYdZ11fI1xSEJXvuqv8Ef0qniIzhqjP76UY0-ix1ABXO6QcvjltG6uUmdoiAkHAgRiLZSKl_rQUC6Oi4LwqaGQdJHXw8iKRfM1Q6pfYXabX97E_Ol9GHn3bA_QZFh9czwnc7"/>
+</div>
+<span>Join 50k+ travelers using our portal</span>
+</div>
+</div>
+<div class="relative">
+<div class="absolute -top-10 -right-10 w-72 h-72 bg-primary/10 rounded-full blur-3xl"></div>
+<div class="absolute -bottom-10 -left-10 w-72 h-72 bg-accent-orange/10 rounded-full blur-3xl"></div>
+<div class="relative rounded-2xl overflow-hidden shadow-2xl shadow-primary/10 border border-white/20">
+<img class="w-full aspect-video lg:aspect-[4/3] object-cover" data-alt="Tourists walking safely in city" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA7ANnAT98Uma9-sMSbXUZ7E8T1OEY_oF72KPjH8eDMouOSOm4MUzjGHPXQQLmz2fST041pelUb7vDtINLY6aJboZ8zxI5MfifWbLp9cxUuuv64-pW658pQJkYAazfsjAaPXild3xrFEvSfConURBy1FAjHX65g9nH76Lv8wYjbCgBQ0On7NYMfIQCqrUAiTpR7wB83NDPSkWvqbSIGe8MkVR3xznIO0dNJip-MUfPWZmtllMCVMTlBw33HrlTCEZFBuyH9dcAymGhn"/>
+<div class="absolute bottom-4 right-4 bg-white/95 dark:bg-background-dark/95 p-4 rounded-xl shadow-lg border border-primary/10">
+<div class="flex items-center gap-3">
+<div class="size-10 bg-green-100 rounded-full flex items-center justify-center text-green-600">
+<span class="material-symbols-outlined">verified_user</span>
+</div>
+<div>
+<p class="text-xs text-gray-500 font-bold uppercase tracking-wider">Status</p>
+<p class="text-sm font-bold text-[#101818] dark:text-white">City Patrol Active</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Quick Service Cards -->
+<section class="bg-white dark:bg-background-dark/50 py-16 border-y border-primary/5 px-6 lg:px-20">
+<div class="max-w-7xl mx-auto">
+<div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-6">
+<div>
+<h2 class="text-primary font-bold tracking-widest uppercase text-sm mb-3">Core Services</h2>
+<h3 class="text-3xl font-black text-[#101818] dark:text-white">Emergency Assistance</h3>
+</div>
+<p class="text-gray-500 max-w-md">Immediate digital tools to help you navigate safety concerns during your visit.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- Report Incident Card -->
+<div class="group p-8 bg-background-light dark:bg-background-dark rounded-2xl border border-transparent hover:border-accent-orange/30 hover:shadow-xl hover:shadow-accent-orange/5 transition-all cursor-pointer">
+<div class="size-14 bg-accent-orange/10 text-accent-orange rounded-xl flex items-center justify-center mb-6 group-hover:bg-accent-orange group-hover:text-white transition-colors">
+<span class="material-symbols-outlined text-3xl">report_problem</span>
+</div>
+<h4 class="text-xl font-bold text-[#101818] dark:text-white mb-3">Report Incident</h4>
+<p class="text-gray-600 dark:text-gray-400 text-sm leading-relaxed mb-6">
+                                Quick reporting for theft, harassment, or medical emergencies. Directly connects to local authorities.
+                            </p>
+<span class="text-accent-orange text-sm font-bold flex items-center gap-2 group-hover:gap-3 transition-all">
+                                START REPORT <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</span>
+</div>
+<!-- Lost & Found Card -->
+<div class="group p-8 bg-background-light dark:bg-background-dark rounded-2xl border border-transparent hover:border-primary/30 hover:shadow-xl hover:shadow-primary/5 transition-all cursor-pointer">
+<div class="size-14 bg-primary/10 text-primary rounded-xl flex items-center justify-center mb-6 group-hover:bg-primary group-hover:text-white transition-colors">
+<span class="material-symbols-outlined text-3xl">search</span>
+</div>
+<h4 class="text-xl font-bold text-[#101818] dark:text-white mb-3">Lost &amp; Found</h4>
+<p class="text-gray-600 dark:text-gray-400 text-sm leading-relaxed mb-6">
+                                Browse our database of recovered items or register your lost belongings with our central tracking system.
+                            </p>
+<span class="text-primary text-sm font-bold flex items-center gap-2 group-hover:gap-3 transition-all">
+                                BROWSE ITEMS <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</span>
+</div>
+<!-- Track Ticket Card -->
+<div class="group p-8 bg-background-light dark:bg-background-dark rounded-2xl border border-transparent hover:border-primary/30 hover:shadow-xl hover:shadow-primary/5 transition-all cursor-pointer">
+<div class="size-14 bg-primary/10 text-primary rounded-xl flex items-center justify-center mb-6 group-hover:bg-primary group-hover:text-white transition-colors">
+<span class="material-symbols-outlined text-3xl">confirmation_number</span>
+</div>
+<h4 class="text-xl font-bold text-[#101818] dark:text-white mb-3">Track Ticket</h4>
+<p class="text-gray-600 dark:text-gray-400 text-sm leading-relaxed mb-6">
+                                Check the real-time status of your submitted reports and receive direct feedback from the safety department.
+                            </p>
+<span class="text-primary text-sm font-bold flex items-center gap-2 group-hover:gap-3 transition-all">
+                                VIEW STATUS <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Safety Tips Section -->
+<section class="py-20 px-6 lg:px-20 overflow-hidden">
+<div class="max-w-7xl mx-auto">
+<div class="text-center mb-16">
+<h2 class="text-primary font-bold tracking-widest uppercase text-sm mb-3">Travel Smarter</h2>
+<h3 class="text-4xl font-black text-[#101818] dark:text-white mb-6">Safety Tips for Travelers</h3>
+<p class="text-gray-600 max-w-2xl mx-auto">Essential knowledge to ensure your trip remains enjoyable and secure from arrival to departure.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+<!-- Tip Card 1 -->
+<div class="bg-white dark:bg-background-dark p-6 rounded-2xl border border-primary/10 hover:-translate-y-2 transition-transform shadow-sm">
+<div class="size-12 bg-red-100 text-red-600 rounded-lg flex items-center justify-center mb-4">
+<span class="material-symbols-outlined">call</span>
+</div>
+<h5 class="text-lg font-bold text-[#101818] dark:text-white mb-2">Emergency Numbers</h5>
+<ul class="text-sm text-gray-600 dark:text-gray-400 space-y-2">
+<li class="flex justify-between"><span>Police:</span> <span class="font-bold">999</span></li>
+<li class="flex justify-between"><span>Ambulance:</span> <span class="font-bold">112</span></li>
+<li class="flex justify-between"><span>Fire:</span> <span class="font-bold">998</span></li>
+</ul>
+</div>
+<!-- Tip Card 2 -->
+<div class="bg-white dark:bg-background-dark p-6 rounded-2xl border border-primary/10 hover:-translate-y-2 transition-transform shadow-sm">
+<div class="size-12 bg-blue-100 text-blue-600 rounded-lg flex items-center justify-center mb-4">
+<span class="material-symbols-outlined">gavel</span>
+</div>
+<h5 class="text-lg font-bold text-[#101818] dark:text-white mb-2">Local Laws</h5>
+<p class="text-sm text-gray-600 dark:text-gray-400">Respect public photography laws and noise ordinances after 10 PM in residential areas.</p>
+<a class="inline-block mt-4 text-xs font-bold text-primary underline" href="#">FULL GUIDELINES</a>
+</div>
+<!-- Tip Card 3 -->
+<div class="bg-white dark:bg-background-dark p-6 rounded-2xl border border-primary/10 hover:-translate-y-2 transition-transform shadow-sm">
+<div class="size-12 bg-primary/10 text-primary rounded-lg flex items-center justify-center mb-4">
+<span class="material-symbols-outlined">directions_bus</span>
+</div>
+<h5 class="text-lg font-bold text-[#101818] dark:text-white mb-2">Public Transport</h5>
+<p class="text-sm text-gray-600 dark:text-gray-400">Use official transit apps and avoid unlicensed cabs. Always check the driver's ID badge.</p>
+<a class="inline-block mt-4 text-xs font-bold text-primary underline" href="#">TRANSPORT MAP</a>
+</div>
+<!-- Tip Card 4 -->
+<div class="bg-white dark:bg-background-dark p-6 rounded-2xl border border-primary/10 hover:-translate-y-2 transition-transform shadow-sm">
+<div class="size-12 bg-orange-100 text-orange-600 rounded-lg flex items-center justify-center mb-4">
+<span class="material-symbols-outlined">health_and_safety</span>
+</div>
+<h5 class="text-lg font-bold text-[#101818] dark:text-white mb-2">Health Safety</h5>
+<p class="text-sm text-gray-600 dark:text-gray-400">Find the nearest pharmacies and hospitals. Bottled water is recommended in older districts.</p>
+<a class="inline-block mt-4 text-xs font-bold text-primary underline" href="#">MEDICAL LIST</a>
+</div>
+</div>
+</div>
+</section>
+<!-- Map Placeholder / Call to Action -->
+<section class="max-w-7xl mx-auto px-6 mb-20">
+<div class="bg-primary rounded-[2rem] overflow-hidden relative flex flex-col md:flex-row items-center">
+<div class="p-12 md:p-16 md:w-1/2 text-white">
+<h3 class="text-3xl font-black mb-6 leading-tight">Need Immediate Assistance While Exploring?</h3>
+<p class="text-primary/10 bg-white/10 rounded-xl p-6 mb-8 text-white/90">
+                            Our mobile app allows you to share your live location with emergency responders with just one tap.
+                        </p>
+<div class="flex gap-4">
+<button class="bg-white text-primary px-8 py-3 rounded-xl font-bold hover:bg-gray-100 transition-colors">Download App</button>
+<button class="bg-primary/20 border border-white/20 text-white px-8 py-3 rounded-xl font-bold hover:bg-white/10 transition-colors">View Map</button>
+</div>
+</div>
+<div class="md:w-1/2 h-80 md:h-auto self-stretch">
+<img class="w-full h-full object-cover" data-alt="Stylized city map with safety markers" data-location="London" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCmUPDU7EoOeMVhSCkJFGYHlIEloRbuhv7W0xLb_kV97UpeKpAkGmGg8wxHLfSQXA_woKNq5MTSrxOZzu8GK2Krzjoiht4BQYmFE_asw6zaUND3IDMWqllagtqrfgz8H2Miw_-BcSmPlBp18V33V17BpXV1obYDYelHVcROBOod8L_rMGZwiWrDb9fcupZqigHPgXpJ1keCjrLzH1b_1Vfv3J0Oc-mlmYF-eDfFIVgJbYqMN08PoVYI3T2Y7StVeUdHP5_Volhwx_Mt"/>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-background-dark text-white/70 py-16 px-6 lg:px-20 border-t border-white/5">
+<div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
+<div class="col-span-1 md:col-span-2">
+<div class="flex items-center gap-3 text-white mb-6">
+<div class="size-8 bg-primary rounded-lg flex items-center justify-center">
+<span class="material-symbols-outlined">shield_person</span>
+</div>
+<h2 class="text-xl font-extrabold tracking-tight">Tourist Safety Portal</h2>
+</div>
+<p class="max-w-md mb-8">
+                        The official portal for international visitors. Committed to providing a safe, secure, and welcoming environment for everyone visiting our city.
+                    </p>
+</div>
+<div>
+<h4 class="text-white font-bold mb-6">Quick Links</h4>
+<ul class="space-y-4 text-sm">
+  <li>
+    <a class="hover:text-primary transition-colors"
+       href="emergency.html">
+      Emergency Contacts
+    </a>
+  </li>
+  <li>
+    <a class="hover:text-primary transition-colors"
+       href="report.html">
+      File a Safety Report
+    </a>
+  </li>
+  <li>
+    <a class="hover:text-primary transition-colors"
+       href="lostandfound.html">
+      Lost Item Search
+    </a>
+  </li>
+  <li>
+    <a class="hover:text-primary transition-colors"
+       href="ticket.html">
+      Track Ticket Status
+    </a>
+  </li>
+  <li>
+    <a class="hover:text-primary transition-colors"
+       href="contact.html">
+      Contact Support
+    </a>
+  </li>
+</ul>
+</div>
+<div>
+<h4 class="text-white font-bold mb-6">Support</h4>
+<ul class="space-y-4 text-sm">
+<li><a class="hover:text-primary" href="safety.html">Safety Guidelines</a></li>
+<li><a class="hover:text-primary" href="emergency.html">Local Emergency Contacts</a></li>
+<li><a class="hover:text-primary" href="report.html">Report an Incident</a></li>
+<li><a class="hover:text-primary" href="ticket.html">Track Ticket Status</a></li>
+</ul>
+</div>
+</div>
+<div class="max-w-7xl mx-auto pt-8 border-t border-white/5 flex flex-col md:flex-row justify-between items-center gap-6">
+<p class="text-xs">© 2024 Ministry of Tourism &amp; Security. All rights reserved.</p>
+<div class="flex gap-6">
+<span class="material-symbols-outlined cursor-pointer hover:text-white">public</span>
+<span class="material-symbols-outlined cursor-pointer hover:text-white">rss_feed</span>
+<span class="material-symbols-outlined cursor-pointer hover:text-white">contact_support</span>
+</div>
+</div>
+</footer>
+</div>
+</body></html>

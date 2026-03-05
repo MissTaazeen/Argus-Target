@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Safety Tips - Tourist Safety Portal</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#007f80",
+                        "accent-orange": "#f97316",
+                        "background-light": "#f5f8f8",
+                        "background-dark": "#0f2323",
+                    },
+                    fontFamily: {
+                        "display": ["Public Sans", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: "Public Sans", sans-serif;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 min-h-screen flex flex-col">
+<!-- Top Navigation Bar -->
+<header class="border-b border-primary/10 bg-white dark:bg-background-dark sticky top-0 z-50">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="flex justify-between items-center h-16">
+<div class="flex items-center gap-8">
+<a class="flex items-center gap-2 group" href="index.html">
+<div class="bg-primary text-white p-1.5 rounded-lg transition-transform group-hover:scale-110">
+<span class="material-symbols-outlined block text-xl">shield_with_heart</span>
+</div>
+<span class="text-xl font-bold tracking-tight text-primary">Tourist Safety Portal</span>
+</a>
+<nav class="hidden md:flex items-center gap-6">
+
+  <!-- Home -->
+  <a class="text-sm font-medium hover:text-primary transition-colors"
+     href="index.html">
+    Home
+  </a>
+
+  <!-- Safety Tips (Active Page) -->
+  <a class="text-sm font-semibold text-primary border-b-2 border-primary pt-0.5"
+     href="safety.html">
+    Safety Tips
+  </a>
+
+  <!-- Emergency -->
+  <a class="text-sm font-medium hover:text-primary transition-colors"
+     href="emergency.html">
+    Emergency
+  </a>
+
+  <!-- Report Incident (Maps option replaced logically) -->
+  <a class="text-sm font-medium hover:text-primary transition-colors"
+     href="report.html">
+    Report
+  </a>
+
+  <!-- Contact -->
+  <a class="text-sm font-medium hover:text-primary transition-colors"
+     href="contact.html">
+    Contact
+  </a>
+
+</nav>
+</div>
+<div class="flex items-center gap-4">
+<div class="relative hidden sm:block">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-primary/60 text-lg">search</span>
+<input class="pl-10 pr-4 py-1.5 bg-primary/5 border-none rounded-full text-sm focus:ring-2 focus:ring-primary w-64" placeholder="Search safety tips..." type="text"/>
+</div>
+<button class="flex items-center justify-center rounded-full bg-primary/10 p-2 text-primary">
+<span class="material-symbols-outlined">person</span>
+</button>
+</div>
+</div>
+</div>
+</header>
+<main class="flex-grow">
+<!-- Hero Section -->
+<section class="relative bg-primary py-16 overflow-hidden">
+<div class="absolute inset-0 opacity-10">
+<div class="absolute inset-0" style="background-image: radial-gradient(circle at 2px 2px, white 1px, transparent 0); background-size: 40px 40px;"></div>
+</div>
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center">
+<h1 class="text-4xl md:text-5xl font-extrabold text-white mb-4">Your Safety is Our Priority</h1>
+<p class="text-primary-100 text-lg md:text-xl max-w-2xl mx-auto text-teal-50 mb-8">
+                    Stay informed and travel with confidence. Discover essential tips, local regulations, and health advice curated by safety experts.
+                </p>
+<div class="max-w-xl mx-auto flex gap-2 p-1.5 bg-white rounded-xl shadow-xl">
+<div class="flex-grow flex items-center px-3">
+<span class="material-symbols-outlined text-primary mr-2">search</span>
+<input class="w-full border-none focus:ring-0 text-slate-800 placeholder:text-slate-400" placeholder="Search for categories like 'Transportation' or 'Health'..." type="text"/>
+</div>
+<button class="bg-accent-orange hover:bg-orange-600 text-white px-6 py-2.5 rounded-lg font-semibold transition-colors">
+                        Search
+                    </button>
+</div>
+</div>
+</section>
+<!-- Safety Categories Grid -->
+<section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+<div class="flex justify-between items-end mb-10">
+<div>
+<h2 class="text-3xl font-bold text-slate-900 dark:text-white">Essential Travel Safety</h2>
+<p class="text-slate-600 dark:text-slate-400 mt-2">Actionable advice for a worry-free journey</p>
+</div>
+<div class="hidden sm:flex items-center gap-2">
+<span class="text-sm font-medium text-slate-500 uppercase tracking-wider">Hot Tips:</span>
+<span class="inline-flex items-center px-3 py-1 rounded-full bg-accent-orange/10 text-accent-orange text-xs font-bold uppercase tracking-tight">
+<span class="material-symbols-outlined text-xs mr-1">bolt</span> Scams Alert
+                    </span>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+<!-- Card 1: Personal Safety -->
+<div class="group bg-white dark:bg-slate-800 rounded-xl shadow-sm border border-slate-100 dark:border-slate-700 overflow-hidden hover:shadow-md transition-all hover:-translate-y-1">
+<div class="h-48 relative overflow-hidden">
+<img class="w-full h-full object-cover transition-transform group-hover:scale-105" data-alt="Safe neighborhood with travelers walking securely" src="https://lh3.googleusercontent.com/aida-public/AB6AXuADbkNboLGbdkhdogDJedkpTtQR77a9meKC4lM_VZShkuNvDQkIiqtpuHa0BfWjhOnaVAWtyZayK_FUg0FZUAVzkMWHae42SCsEQH70J2OIBK_v8tgsQ0ypf70nJSynK5d9mqSUl-_eTLJlGFXP4QXnNqQA2jd2FS77HxWRhkt-RX6ZDqrSQgrIPllvkBVuDUA9UngU0mIIGeRKFqrGJPqyQM3Y0sRytSP8kXLpa0mTT_bgqVIB5dc11RabXjf6nh7QMdIVnVdBmUYp"/>
+<div class="absolute top-4 left-4 bg-primary text-white p-2 rounded-lg">
+<span class="material-symbols-outlined">security</span>
+</div>
+</div>
+<div class="p-6">
+<h3 class="text-xl font-bold mb-2 group-hover:text-primary transition-colors">Personal Safety</h3>
+<p class="text-slate-600 dark:text-slate-400 text-sm leading-relaxed mb-6">
+                            Keep your valuables secure, carry digital copies of IDs, and stay aware of your surroundings in crowded tourist spots.
+                        </p>
+<ul class="space-y-2 mb-6 text-sm text-slate-500 dark:text-slate-400">
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-xs text-primary">check_circle</span> Use anti-theft bags</li>
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-xs text-primary">check_circle</span> Avoid dark alleys at night</li>
+</ul>
+<button class="w-full py-2 px-4 bg-primary/5 hover:bg-primary hover:text-white text-primary font-semibold rounded-lg transition-all border border-primary/20">
+                            Learn More
+                        </button>
+</div>
+</div>
+<!-- Card 2: Transportation -->
+<div class="group bg-white dark:bg-slate-800 rounded-xl shadow-sm border border-slate-100 dark:border-slate-700 overflow-hidden hover:shadow-md transition-all hover:-translate-y-1">
+<div class="h-48 relative overflow-hidden">
+<img class="w-full h-full object-cover transition-transform group-hover:scale-105" data-alt="Official city taxi waiting at a stand" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDW4oKEIYSwF7nTwYN8qrCPTX3r8mBV7QQ9ihBCu7HDuk_NGpMwx9DQGn-nusYW4w_axZP7I5sGdnpVlmYvv90HfQzAbPMEfbu0Na6l9VNF1G7jMpUy4wVjpl52FjbNlyK8v8GqBRZZCNRzzfVrPLK8Psv7CxfEIrKoa-hSiMYvPmkRGchIImF22UoPKHe3rPS2xmsGetn30eU4EsEqiiOxRJwrgW2T2b402HUGchvlzX6Kr72n4XZyp46KJTlr52TEtGnkJdzxrjN7"/>
+<div class="absolute top-4 left-4 bg-primary text-white p-2 rounded-lg">
+<span class="material-symbols-outlined">directions_bus</span>
+</div>
+</div>
+<div class="p-6">
+<h3 class="text-xl font-bold mb-2 group-hover:text-primary transition-colors">Transportation</h3>
+<p class="text-slate-600 dark:text-slate-400 text-sm leading-relaxed mb-6">
+                            Only use registered taxi services and rideshare apps. Familiarize yourself with the public transit map before heading out.
+                        </p>
+<ul class="space-y-2 mb-6 text-sm text-slate-500 dark:text-slate-400">
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-xs text-primary">check_circle</span> Agree on price first</li>
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-xs text-primary">check_circle</span> Use official transport cards</li>
+</ul>
+<button class="w-full py-2 px-4 bg-primary/5 hover:bg-primary hover:text-white text-primary font-semibold rounded-lg transition-all border border-primary/20">
+                            Learn More
+                        </button>
+</div>
+</div>
+<!-- Card 3: Health & Wellness -->
+<div class="group bg-white dark:bg-slate-800 rounded-xl shadow-sm border border-slate-100 dark:border-slate-700 overflow-hidden hover:shadow-md transition-all hover:-translate-y-1">
+<div class="h-48 relative overflow-hidden">
+<img class="w-full h-full object-cover transition-transform group-hover:scale-105" data-alt="Fresh organic food and clean bottled water" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAwRV9LLg4LxpYKRLPER4alnQjBB5yu5Vi-lexlmTPl71YYLgQR5rSQnIDgbbS2MNnKqgOkm94o5A2ww0ifGTHyjzZ6XLjTAQ8AUfGQW_QURhe0iLPtcG72OQBv0FAefJd-BEZwIdlaIZDsOkPiVYGWNTLQssXquoVAG5UymEv_J_REpcNPnIBpriEV1dagCvhiLxCFJtFwJFoZaxqNo5a89eidnDPr25NcpTWV0rj0aQgZKBjAuAeMq2-pNgdDuIbyrtSmBaXBGDUz"/>
+<div class="absolute top-4 left-4 bg-primary text-white p-2 rounded-lg">
+<span class="material-symbols-outlined">medical_services</span>
+</div>
+</div>
+<div class="p-6">
+<h3 class="text-xl font-bold mb-2 group-hover:text-primary transition-colors">Health &amp; Wellness</h3>
+<p class="text-slate-600 dark:text-slate-400 text-sm leading-relaxed mb-6">
+                            Drink bottled water where tap isn't safe. Keep a list of local pharmacies and your insurance details easily accessible.
+                        </p>
+<ul class="space-y-2 mb-6 text-sm text-slate-500 dark:text-slate-400">
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-xs text-primary">check_circle</span> Stay hydrated in heat</li>
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-xs text-primary">check_circle</span> Carry basic first-aid</li>
+</ul>
+<button class="w-full py-2 px-4 bg-primary/5 hover:bg-primary hover:text-white text-primary font-semibold rounded-lg transition-all border border-primary/20">
+                            Learn More
+                        </button>
+</div>
+</div>
+<!-- Card 4: Local Laws -->
+<div class="group bg-white dark:bg-slate-800 rounded-xl shadow-sm border border-slate-100 dark:border-slate-700 overflow-hidden hover:shadow-md transition-all hover:-translate-y-1">
+<div class="h-48 relative overflow-hidden">
+<img class="w-full h-full object-cover transition-transform group-hover:scale-105" data-alt="Historical architecture representing local culture and law" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCjt1hn1dUsPx4BZyYZi4A2VRYbIcFYQdCl9bxKTkMdWGyxy8hTPrQx7U728DITk3sy6Z2vEzIdwDNimgZLpw_97tSrzkMs9wkHH1J0YbOTM69M8NxpovvXpeANdKhLGuJEnXt06eKFpYJNnZZKFfAFfR4EEE6dtErm1MKdFBDE6cjxohCoz3rVLch6AEGsnBMr2CBP8M7_q_uMDqLk3rasb6ey0TGmKIO7rCYj7Xj3d5ECPrOnEzP_eUzrcioIRK431Rs0yjHt_GqJ"/>
+<div class="absolute top-4 left-4 bg-primary text-white p-2 rounded-lg">
+<span class="material-symbols-outlined">gavel</span>
+</div>
+</div>
+<div class="p-6">
+<h3 class="text-xl font-bold mb-2 group-hover:text-primary transition-colors">Local Laws</h3>
+<p class="text-slate-600 dark:text-slate-400 text-sm leading-relaxed mb-6">
+                            Respect cultural norms and photography restrictions at religious sites. Understand local alcohol and behavior regulations.
+                        </p>
+<ul class="space-y-2 mb-6 text-sm text-slate-500 dark:text-slate-400">
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-xs text-primary">check_circle</span> Check dress codes</li>
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-xs text-primary">check_circle</span> Respect quiet hours</li>
+</ul>
+<button class="w-full py-2 px-4 bg-primary/5 hover:bg-primary hover:text-white text-primary font-semibold rounded-lg transition-all border border-primary/20">
+                            Learn More
+                        </button>
+</div>
+</div>
+</div>
+</section>
+<!-- Quick Help Section -->
+<section class="bg-primary/5 py-16 border-y border-primary/10">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-12 items-center">
+<div class="lg:col-span-1">
+<h3 class="text-2xl font-bold text-slate-900 mb-4">Quick Assistance</h3>
+<p class="text-slate-600 mb-6">Need immediate help or looking for nearby services? Use our quick links to get the support you need instantly.</p>
+<div class="space-y-4">
+<div class="flex items-center gap-4 bg-white p-4 rounded-xl shadow-sm border border-slate-100">
+<div class="bg-red-100 text-red-600 p-2 rounded-lg"><span class="material-symbols-outlined">call</span></div>
+<div>
+<div class="text-xs font-bold text-slate-400 uppercase tracking-wider">Emergency Number</div>
+<div class="text-lg font-bold text-slate-900">911 / 112</div>
+</div>
+</div>
+<div class="flex items-center gap-4 bg-white p-4 rounded-xl shadow-sm border border-slate-100">
+<div class="bg-primary/10 text-primary p-2 rounded-lg"><span class="material-symbols-outlined">local_police</span></div>
+<div>
+<div class="text-xs font-bold text-slate-400 uppercase tracking-wider">Tourist Police</div>
+<div class="text-lg font-bold text-slate-900">+1 (800) 123-4567</div>
+</div>
+</div>
+</div>
+</div>
+<div class="lg:col-span-2">
+<div class="bg-white dark:bg-slate-800 p-6 rounded-2xl shadow-lg border border-slate-100 dark:border-slate-700">
+<div class="flex items-center justify-between mb-4">
+<h4 class="font-bold text-lg">Nearby Safety Services</h4>
+<button class="text-primary text-sm font-semibold flex items-center gap-1">Open Full Map <span class="material-symbols-outlined text-sm">open_in_new</span></button>
+</div>
+<div class="aspect-video w-full rounded-xl bg-slate-100 dark:bg-slate-700 relative overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Map showing local police stations and hospitals" data-location="City Center" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDrOaLu81uFzfcf5OLz5TWYzASG5bmID2KsHhSGoAzixbCKDtK9SA_A_A1C650hhy5lDV2pPWlMcBNrcsC5yFJvFVxn6ZVfzJSkYKz3fnXP48G8BOqZXsIm2-QkymV9pY6aYnaC5nTLnPVZhdP_2RtSjadWQJQXnyHtd3cduoKo1qP53NQ0gCrg31ySvFVjDY-i-uyQNdcjlAevNNxlKlHnmHK26BWjhsyfrmCJBpJzXEZheNQc9LgbVSUZBtprovTY9LTykmOakZ-P"/>
+<div class="absolute inset-0 bg-primary/10 flex items-center justify-center">
+<div class="bg-white px-4 py-2 rounded-full shadow-lg flex items-center gap-2">
+<span class="material-symbols-outlined text-primary">location_on</span>
+<span class="text-sm font-medium">Hospitals &amp; Police Stations</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-slate-900 text-slate-300 py-12">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
+<div class="col-span-1 md:col-span-1">
+<div class="flex items-center gap-2 text-white mb-6">
+<div class="bg-primary p-1.5 rounded-lg">
+<span class="material-symbols-outlined block text-xl">shield_with_heart</span>
+</div>
+<span class="text-xl font-bold">Tourist Safety</span>
+</div>
+<p class="text-sm leading-relaxed">
+                        The ultimate resource for international travelers. Providing real-time safety updates, local advice, and emergency support worldwide.
+                    </p>
+</div>
+<div>
+<h5 class="text-white font-bold mb-6">Resources</h5>
+<ul class="space-y-4 text-sm">
+<li><a class="hover:text-primary transition-colors" href="emergency.html">Emergency Guide</a></li>
+<li><a class="hover:text-primary transition-colors" href="safety.html">Safety Checklist</a></li>
+<li><a class="hover:text-primary transition-colors" href="contact.html">Insurance Providers</a></li>
+<li><a class="hover:text-primary transition-colors" href="emergency.html">Embassy Directory</a></li>
+</ul>
+</div>
+<div>
+<h5 class="text-white font-bold mb-6">Explore</h5>
+<ul class="space-y-4 text-sm">
+<li><a class="hover:text-primary transition-colors" href="#">Safe Destinations</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Travel Alerts</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Mobile App</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Newsletter</a></li>
+</ul>
+</div>
+<div>
+<h5 class="text-white font-bold mb-6">Support</h5>
+<ul class="space-y-4 text-sm">
+<li><a class="hover:text-primary transition-colors" href="#">Help Center</a></li>
+<li><a class="hover:text-primary transition-colors" href="report.html">Report an Incident</a></li>
+<li><a class="hover:text-primary transition-colors" href="contact.html">Contact Us</a></li>
+<li><a class="hover:text-primary transition-colors" href="index.html">Privacy Policy</a></li>
+</ul>
+</div>
+</div>
+<div class="pt-8 border-t border-slate-800 flex flex-col md:flex-row justify-between items-center gap-4 text-xs font-medium uppercase tracking-widest text-slate-500">
+<p>© 2024 Tourist Safety Portal. All rights reserved.</p>
+<div class="flex gap-6">
+<a href="https://twitter.com" target="_blank">Twitter</a>
+<a href="https://facebook.com" target="_blank">Facebook</a>
+<a href="https://instagram.com" target="_blank">Instagram</a>
+</div>
+</div>
+</div>
+</footer>
+</body></html>

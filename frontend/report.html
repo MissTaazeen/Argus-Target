@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Report Incident | Tourist Safety Portal</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@300;400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#007f80",
+                        "accent-orange": "#f97316",
+                        "background-light": "#f5f8f8",
+                        "background-dark": "#0f2323",
+                    },
+                    fontFamily: {
+                        "display": ["Public Sans", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        body { font-family: 'Public Sans', sans-serif; }
+        .form-select {
+            background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3e%3cpath stroke='%236b7280' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M6 8l4 4 4-4'/%3e%3c/svg%3e");
+            background-position: right 0.5rem center;
+            background-repeat: no-repeat;
+            background-size: 1.5em 1.5em;
+            padding-right: 2.5rem;
+            -webkit-appearance: none;
+            -moz-appearance: none;
+            appearance: none;
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-[#101818] min-h-screen">
+<!-- Top Navigation Bar -->
+<header class="sticky top-0 z-50 w-full bg-white/80 dark:bg-[#1a2e2e]/80 backdrop-blur-md border-b border-gray-100 dark:border-gray-800 shadow-sm">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="flex justify-between items-center h-16">
+<div class="flex items-center gap-3"><div class="bg-primary w-10 h-10 rounded-xl flex items-center justify-center text-white shadow-lg shadow-primary/20">
+<span class="material-symbols-outlined text-2xl block">shield_with_heart</span>
+</div>
+<span class="text-xl font-extrabold tracking-tight text-[#101818] dark:text-white ml-1">Safety<span class="text-primary">Portal</span></span></div>
+<nav class="hidden md:flex items-center gap-8">
+
+  <!-- Home -->
+  <a class="text-sm font-semibold text-gray-500 hover:text-primary transition-all"
+     href="index.html">
+    Home
+  </a>
+
+  <!-- Safety Guides -->
+  <a class="text-sm font-semibold text-gray-500 hover:text-primary transition-all"
+     href="safety.html">
+    Safety Guides
+  </a>
+
+  <!-- Report Incident (Active) -->
+  <a class="text-sm font-bold text-primary border-b-2 border-primary pb-1"
+     href="report.html">
+    Report
+  </a>
+
+  <!-- Lost & Found -->
+  <a class="text-sm font-semibold text-gray-500 hover:text-primary transition-all"
+     href="lostandfound.html">
+    Lost & Found
+  </a>
+
+  <!-- Track Ticket -->
+  <a class="text-sm font-semibold text-gray-500 hover:text-primary transition-all"
+     href="ticket.html">
+    Track
+  </a>
+
+  <!-- Emergency -->
+  <a class="text-sm font-semibold text-gray-500 hover:text-primary transition-all"
+     href="emergency.html">
+    Emergency
+  </a>
+
+  <!-- Contact -->
+  <a class="text-sm font-semibold text-gray-500 hover:text-primary transition-all"
+     href="contact.html">
+    Contact
+  </a>
+
+</nav>
+<div class="flex items-center gap-4">
+<a href="emergency.html"
+   class="bg-accent-orange hover:bg-orange-600 text-white px-5 py-2 rounded-lg font-bold text-sm transition-all flex items-center gap-2 shadow-md">
+  <span class="material-symbols-outlined text-sm">emergency</span>
+  Emergency Call
+</a>
+</div>
+</div>
+</div>
+</header>
+<main class="max-w-4xl mx-auto px-4 py-12">
+<!-- Title Section -->
+<div class="mb-10 text-center md:text-left">
+<h1 class="text-4xl font-black text-[#101818] dark:text-white mb-3">Report a Safety Incident</h1>
+<p class="text-lg text-gray-600 dark:text-gray-400 max-w-2xl">
+                Your report helps us coordinate with local authorities to maintain a safer environment for everyone. Please provide as much detail as possible.
+            </p>
+</div>
+<form class="space-y-8">
+<!-- Section 1: Incident Details -->
+<section class="bg-white dark:bg-[#1a2e2e] rounded-2xl shadow-sm border border-gray-100 dark:border-gray-800 p-8 md:p-10">
+<div class="flex items-center gap-3 mb-6 border-b border-gray-50 dark:border-gray-800 pb-4">
+<span class="material-symbols-outlined text-primary bg-primary/10 p-2 rounded-lg">description</span>
+<h2 class="text-xl font-bold text-[#101818] dark:text-white">Incident Details</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div class="md:col-span-1">
+<label class="block text-sm font-bold text-gray-700 dark:text-gray-300 mb-2 tracking-wide uppercase text-xs">Incident Category <span class="text-accent-orange">*</span></label>
+<select name="incidentType" required
+ class="w-full bg-gray-50/50 border border-gray-200 dark:bg-gray-800/50 dark:border-gray-700 rounded-xl h-12 px-4 focus:ring-4 focus:ring-primary/10 focus:border-primary outline-none transition-all text-sm font-medium">
+<option value="">Select Category</option>
+<option value="theft">Theft / Robbery</option>
+<option value="medical">Medical Emergency</option>
+<option value="harassment">Harassment</option>
+<option value="infrastructure">Infrastructure Issue</option>
+<option value="scam">Scam / Fraud</option>
+<option value="other">Other</option>
+</select>
+</div>
+<div class="md:col-span-1">
+<label class="block text-sm font-bold text-gray-700 dark:text-gray-300 mb-2 tracking-wide uppercase text-xs">Incident Title <span class="text-accent-orange">*</span></label>
+<label class="block text-sm font-bold text-gray-700 dark:text-gray-300 mb-2 tracking-wide uppercase text-xs">
+  Full Name
+</label>
+<input name="fullName" required
+  class="w-full bg-gray-50/50 border border-gray-200 dark:bg-gray-800/50 dark:border-gray-700 rounded-xl h-12 px-4 focus:ring-4 focus:ring-primary/10 focus:border-primary outline-none transition-all placeholder:text-gray-400 text-sm font-medium"
+  placeholder="John Doe"
+  type="text"/>
+</div>
+<div class="md:col-span-2">
+<label class="block text-sm font-bold text-gray-700 dark:text-gray-300 mb-2 tracking-wide uppercase text-xs">Detailed Description</label>
+<textarea class="w-full bg-gray-50/50 border border-gray-200 dark:bg-gray-800/50 dark:border-gray-700 rounded-xl p-4 focus:ring-4 focus:ring-primary/10 focus:border-primary outline-none transition-all placeholder:text-gray-400 text-sm font-medium" placeholder="Describe the incident, involved persons, and any other relevant details..." rows="4"></textarea>
+</div>
+</div>
+</section>
+<!-- Section 2: Location & Time -->
+<section class="bg-white dark:bg-[#1a2e2e] rounded-2xl shadow-sm border border-gray-100 dark:border-gray-800 p-8 md:p-10">
+<div class="flex items-center gap-3 mb-6 border-b border-gray-50 dark:border-gray-800 pb-4">
+<span class="material-symbols-outlined text-primary bg-primary/10 p-2 rounded-lg">location_on</span>
+<h2 class="text-xl font-bold text-[#101818] dark:text-white">Location &amp; Time</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div class="space-y-6">
+<div>
+<label class="block text-sm font-bold text-gray-700 dark:text-gray-300 mb-2 tracking-wide uppercase text-xs">Location Information <span class="text-accent-orange">*</span></label>
+<div class="relative">
+<input name="location" required
+class="w-full bg-gray-50/50 border border-gray-200 dark:bg-gray-800/50 dark:border-gray-700 rounded-xl h-12 px-4 ..."
+placeholder="Enter address or landmark"
+type="text"/>
+<span class="material-symbols-outlined absolute left-3 top-3 text-gray-400">search</span>
+</div>
+</div>
+<div>
+<label class="block text-sm font-bold text-gray-700 dark:text-gray-300 mb-2 tracking-wide uppercase text-xs">Date &amp; Time of Incident</label>
+<div class="flex gap-3">
+<input class="w-full bg-gray-50/50 border border-gray-200 dark:bg-gray-800/50 dark:border-gray-700 rounded-xl h-12 px-4 focus:ring-4 focus:ring-primary/10 focus:border-primary outline-none transition-all placeholder:text-gray-400 text-sm font-medium" type="date"/>
+<input class="w-full bg-gray-50/50 border border-gray-200 dark:bg-gray-800/50 dark:border-gray-700 rounded-xl h-12 px-4 focus:ring-4 focus:ring-primary/10 focus:border-primary outline-none transition-all placeholder:text-gray-400 text-sm font-medium" type="time"/>
+</div>
+</div>
+</div>
+<div class="h-full min-h-[200px]">
+<label class="block text-sm font-bold text-gray-700 dark:text-gray-300 mb-2 tracking-wide uppercase text-xs">Pin on Map</label>
+<div class="relative w-full h-44 md:h-full rounded-lg bg-gray-100 dark:bg-gray-800 overflow-hidden border border-gray-200 dark:border-gray-700 flex items-center justify-center">
+<div class="absolute inset-0 bg-cover bg-center opacity-60" data-alt="Abstract map layout of a city center" data-location="City Center" style="background-image: url('https://placeholder.pics/svg/300')"></div>
+<div class="relative z-10 flex flex-col items-center gap-2">
+<span class="material-symbols-outlined text-4xl text-primary animate-bounce">location_on</span>
+<button class="bg-white px-4 py-2 rounded-full shadow-lg text-xs font-bold text-primary flex items-center gap-1" type="button">
+<span class="material-symbols-outlined text-sm">my_location</span>
+                                    Use My Location
+                                </button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 3: Your Information -->
+<section class="bg-white dark:bg-[#1a2e2e] rounded-2xl shadow-sm border border-gray-100 dark:border-gray-800 p-8 md:p-10">
+<div class="flex items-center gap-3 mb-6 border-b border-gray-50 dark:border-gray-800 pb-4">
+<span class="material-symbols-outlined text-primary bg-primary/10 p-2 rounded-lg">person</span>
+<h2 class="text-xl font-bold text-[#101818] dark:text-white">Your Information</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div class="md:col-span-2">
+<label class="block text-sm font-bold text-gray-700 dark:text-gray-300 mb-2 tracking-wide uppercase text-xs">Full Name</label>
+<input name="incidentTitle" required
+class="w-full bg-gray-50/50 border border-gray-200 dark:bg-gray-800/50 dark:border-gray-700 rounded-xl h-12 px-4 ..."
+placeholder="e.g., Bag snatched near Central Square"
+type="text"/>
+</div>
+<div>
+<label class="block text-sm font-bold text-gray-700 dark:text-gray-300 mb-2 tracking-wide uppercase text-xs">Email Address</label>
+<input class="w-full bg-gray-50/50 border border-gray-200 dark:bg-gray-800/50 dark:border-gray-700 rounded-xl h-12 px-4 focus:ring-4 focus:ring-primary/10 focus:border-primary outline-none transition-all placeholder:text-gray-400 text-sm font-medium" placeholder="john@example.com" type="email"/>
+</div>
+<div>
+<label class="block text-sm font-bold text-gray-700 dark:text-gray-300 mb-2 tracking-wide uppercase text-xs">Phone Number</label>
+<input class="w-full bg-gray-50/50 border border-gray-200 dark:bg-gray-800/50 dark:border-gray-700 rounded-xl h-12 px-4 focus:ring-4 focus:ring-primary/10 focus:border-primary outline-none transition-all placeholder:text-gray-400 text-sm font-medium" placeholder="+1 (555) 000-0000" type="tel"/>
+</div>
+</div>
+</section>
+<!-- Form Submission -->
+<div class="flex flex-col items-center gap-6">
+<div class="bg-primary/5 p-4 rounded-xl border border-primary/10 flex items-start gap-3 max-w-2xl">
+<span class="material-symbols-outlined text-primary mt-0.5">info</span>
+<p class="text-sm text-gray-600 dark:text-gray-400">
+<span class="font-bold text-primary">Note:</span> Your privacy is our priority. Upon submission, a unique <span class="font-bold">Ticket ID</span> will be generated for your reference. You can use this ID to track updates on your report.
+                    </p>
+</div>
+<button class="w-full md:w-auto min-w-[300px] bg-primary hover:bg-[#006666] text-white py-4 px-8 rounded-xl font-black text-lg transition-all shadow-xl shadow-primary/20 flex items-center justify-center gap-3" type="submit">
+                    Submit Report
+                    <span class="material-symbols-outlined">send</span>
+</button>
+</div>
+</form>
+</main>
+<footer class="bg-white dark:bg-[#1a2e2e] border-t border-gray-100 dark:border-gray-800 mt-20 py-10 text-center">
+<div class="max-w-7xl mx-auto px-4">
+<div class="flex flex-col items-center gap-4">
+<div class="flex items-center gap-2 opacity-50">
+<span class="material-symbols-outlined">gpp_maybe</span>
+<span class="text-sm font-bold uppercase tracking-widest">Official Government Portal</span>
+</div>
+<p class="text-xs text-gray-500">© 2024 Tourist Safety Portal. All rights reserved. Your data is encrypted and handled securely.</p>
+</div>
+</div>
+</footer>
+</body>
+</html>
